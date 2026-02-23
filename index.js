@@ -33,7 +33,7 @@ const root = {
       return false; // User with the same ID already exists
     }
     database.users.push({ id, name, email });
-    return true;
+    return true; // User created successfully
   },
 };
 
